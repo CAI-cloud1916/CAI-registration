@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Register for Cotton India 2026–27." />
+    <title>Registration | Cotton India 2026–27</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="registration.css" />
+  </head>
+  <body class="registration-page">
+    <header class="registration-header">
+      <a class="brand" href="index.html" aria-label="Back to Cotton India home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 44 44" fill="none">
+            <circle
+              cx="22"
+              cy="22"
+              r="20.5"
+              stroke="currentColor"
+              stroke-width="2"
+            />
+            <path
+              d="M22 37V23.5M22 28.5 15.2 23M22 31.5 28.8 26"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+            />
+            <path
+              d="M13.2 19.2c-2.1-2.7.3-6.2 3.7-5.7.5-3.4 4.5-4.5 6.5-1.8 2.9-1.6 6.2.8 5.5 4 .9 2.4-.6 4.8-2.8 5.1-2.2 2.5-5.9 1.1-6.7-1.2-2.6.7-5-1-6.2-.5Z"
+              fill="currentColor"
+            />
+          </svg>
+        </span>
+        <span class="brand-copy"
+          ><strong>Cotton Association<br />of India</strong
+          ><small>Established 1921</small></span
+        >
+      </a>
+      <a class="registration-back" href="index.html#register"
+        ><span aria-hidden="true">←</span> Back to event</a
+      >
+    </header>
+
+    <main>
+      <section
+        class="registration-form-section"
+        aria-labelledby="registration-form-title"
+      >
+        <div class="section-shell form-layout">
+          <div class="form-intro">
+            <p class="section-label">05 / Registration</p>
+            <h1 id="registration-form-title">
+              Your place<br /><em>starts here.</em>
+            </h1>
+            <p>
+              Tell us a little about yourself and we’ll keep your details ready
+              for Cotton India 2026–27.
+            </p>
+            <div class="form-summary">
+              <span>Event</span><strong>Cotton India 2026–27</strong
+              ><span>Format</span><strong>Two-day event · Mumbai</strong>
+            </div>
+          </div>
+          <form class="registration-form" id="attendee-form">
+            <div class="form-heading">
+              <span>Registration form</span
+              ><small>All fields marked * are required</small>
+            </div>
+            <fieldset>
+              <legend>Registration type</legend>
+              <div class="member-options">
+                <label class="member-option"
+                  ><input
+                    type="radio"
+                    name="memberType"
+                    value="CAI Member"
+                    required
+                  /><span
+                    ><b>CAI Member</b><small>₹8,000 + GST</small></span
+                  ></label
+                >
+                <label class="member-option"
+                  ><input
+                    type="radio"
+                    name="memberType"
+                    value="Non-member"
+                  /><span
+                    ><b>Non-member</b><small>₹9,500 + GST</small></span
+                  ></label
+                >
+              </div>
+            </fieldset>
+            <div class="form-grid">
+              <label class="form-field"
+                ><span>Full name *</span
+                ><input
+                  type="text"
+                  name="fullName"
+                  autocomplete="name"
+                  placeholder="Enter your full name"
+                  required
+              /></label>
+              <label class="form-field"
+                ><span>Designation *</span
+                ><input
+                  type="text"
+                  name="designation"
+                  placeholder="Your designation"
+                  required
+              /></label>
+              <label class="form-field"
+                ><span>Organization *</span
+                ><input
+                  type="text"
+                  name="organization"
+                  autocomplete="organization"
+                  placeholder="Company / organization"
+                  required
+              /></label>
+              <label class="form-field"
+                ><span>Work email *</span
+                ><input
+                  type="email"
+                  name="email"
+                  autocomplete="email"
+                  placeholder="name@company.com"
+                  required
+              /></label>
+              <label class="form-field"
+                ><span>Address *</span
+                ><input
+                  type="text"
+                  name="address"
+                  autocomplete="address-line1"
+                  placeholder="Your full address"
+                  required
+              /></label>
+              <label class="form-field"
+                ><span>Mobile number *</span
+                ><input
+                  type="tel"
+                  name="phone"
+                  autocomplete="tel"
+                  placeholder="+91 00000 00000"
+                  required
+              /></label>
+              <label class="form-field"
+                ><span>City *</span
+                ><input
+                  type="text"
+                  name="city"
+                  autocomplete="address-level2"
+                  placeholder="Your city"
+                  required
+              /></label>
+              <label class="form-field"
+                ><span>State *</span
+                ><input
+                  type="text"
+                  name="state"
+                  autocomplete="address-level1"
+                  placeholder="Your state"
+                  required
+              /></label>
+              <label class="form-field form-field-wide"
+                ><span>GSTIN / billing details <small>(optional)</small></span
+                ><input
+                  type="text"
+                  name="gstin"
+                  placeholder="Enter GSTIN if an invoice is required"
+              /></label>
+            </div>
+            <label class="consent"
+              ><input type="checkbox" required /><span
+                >I agree to be contacted by the Cotton Association of India
+                about this event and related registration updates. *</span
+              ></label
+            >
+            <button class="button button-primary form-submit" type="submit">
+              Submit registration <span aria-hidden="true">→</span>
+            </button>
+            <p class="form-success" role="status" aria-live="polite">
+              Thank you — your details have been received for review.
+            </p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="registration-footer">
+      <span>© 2026 Cotton Association of India</span
+      ><a href="index.html">Cotton India 2026–27</a>
+    </footer>
+    <script src="registration.js"></script>
+  </body>
+</html>
